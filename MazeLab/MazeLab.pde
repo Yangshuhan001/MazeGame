@@ -47,6 +47,7 @@ void draw() {
   drawGoal();
   for (int i = 0; i < enemies.length; i++) enemies[i].display();
   player.display();
+  if (state != 0) drawResult();
 }
 
 void keyPressed() {
